@@ -44,6 +44,7 @@
 "zh": null
 },
 "amc scream unseen october 26|2026": {},
+"amc screen unseen december 7|2026": {},
 "amc screen unseen november 16|2026": {},
 "amc screen unseen november 2|2026": {},
 "amc screen unseen november 9|2026": {},
@@ -83,6 +84,11 @@
 "bitter christmas|2026": {
 "douban": "36690639",
 "lang": "Spanish",
+"zh": null
+},
+"black christmas|1974": {
+"douban": "1299646",
+"lang": "English",
 "zh": null
 },
 "blood rage|1987": {
@@ -211,6 +217,7 @@
 "zh": "牛仔和外星人"
 },
 "crunchyroll anime nights dive in wonderland|2026": {},
+"cuckoo clock|2026": {},
 "cycle of love|2026": {
 "douban": null,
 "lang": null,
@@ -293,6 +300,11 @@
 "engauge 2026 tainted|1968": {},
 "engauge 2026 we are all together|": {},
 "enhypen world tour blood saga|2026": {},
+"eternal return|2026": {
+"douban": "36403079",
+"lang": "English",
+"zh": null
+},
 "everest the other side|2026": {},
 "fallen angels by noel coward|2026": {},
 "fargo in|1996": {},
@@ -1010,6 +1022,11 @@
 "zh": "闪灵"
 },
 "siff book club twilight|2008": {},
+"siff movie club damnation|1988": {
+"douban": null,
+"lang": "Hungarian",
+"zh": null
+},
 "siff movie club the discreet charm of the bourgeoisie|1972": {
 "douban": "1303364",
 "lang": "French",
@@ -1140,11 +1157,13 @@
 },
 "tomorrow x together world tour act tomorrow|2026": {},
 "totally 80s sing along|": {},
+"tr nny jackass|2026": {},
 "traces of justice|2026": {
 "douban": "37247814",
 "lang": "Chinese",
 "zh": "神探之痕迹"
 },
+"train|2026": {},
 "trick r treat|2007": {
 "douban": "1940086",
 "lang": "English",
@@ -1203,6 +1222,11 @@
 "victorian psycho|2026": {
 "douban": null,
 "lang": "English",
+"zh": null
+},
+"vile|2026": {
+"douban": null,
+"lang": null,
 "zh": null
 },
 "violent night 2|2026": {},
