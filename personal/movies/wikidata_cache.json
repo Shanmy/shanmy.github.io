@@ -1,4 +1,9 @@
 {
+"2046|2004": {
+"douban": "1291555",
+"lang": "Mandarin",
+"zh": "2046"
+},
 "418|2026": {},
 "a beautiful mind 25th anniversary|2026": {},
 "a nightmare on elm street|": {
@@ -54,6 +59,7 @@
 "lang": "English",
 "zh": null
 },
+"andre rieus 2026 christmas concert let it snow|2026": {},
 "angry birds movie 10th anniversary|2026": {},
 "anybody but linda|": {},
 "apple|1980": {},
@@ -93,6 +99,11 @@
 },
 "blood rage|1987": {
 "douban": "2368035",
+"lang": "English",
+"zh": null
+},
+"bluebeards eighth wife|1938": {
+"douban": "1727777",
 "lang": "English",
 "zh": null
 },
@@ -206,6 +217,11 @@
 "douban": "1926816",
 "lang": "English",
 "zh": "欢乐梅姑"
+},
+"community screening singin in the rain|1952": {
+"douban": "1293460",
+"lang": "English",
+"zh": "雨中曲"
 },
 "cosmic samson|2026": {
 "douban": null,
@@ -577,6 +593,7 @@
 "lang": "Tamil",
 "zh": null
 },
+"jawbreaker a film about anti cimex|2025": {},
 "jennifers body|2009": {
 "douban": "2295401",
 "lang": "English",
@@ -1224,6 +1241,7 @@
 "lang": "English",
 "zh": "这就是英格兰"
 },
+"this symphony may contain hope|2026": {},
 "three dollar bill cinema presents two eyes|2020": {},
 "tokyo godfathers|2003": {
 "douban": null,
@@ -1270,6 +1288,16 @@
 "zh": null
 },
 "tv party doomed occult detectives|": {},
+"twilight saga breaking dawn part 1|2011": {
+"douban": "3289081",
+"lang": "English",
+"zh": "暮光之城：破晓1"
+},
+"twilight saga breaking dawn part 2|2012": {
+"douban": "3289081",
+"lang": "English",
+"zh": "暮光之城：破晓1"
+},
 "twilight saga eclipse|2010": {
 "douban": "3289086",
 "lang": "English",
