@@ -43,6 +43,11 @@
 "lang": "English",
 "zh": null
 },
+"all of a sudden|2026": {
+"douban": "37342630",
+"lang": "French",
+"zh": null
+},
 "always yours never mine|2026": {
 "douban": null,
 "lang": null,
@@ -71,6 +76,12 @@
 "lang": "English",
 "zh": "艺术家与模特"
 },
+"avengers doomsday|2026": {
+"douban": "36011202",
+"lang": "English",
+"zh": "复仇者联盟5"
+},
+"baron von terror presents rare exports|": {},
 "baxter vera baxter|1977": {},
 "begotten|1989": {},
 "behemoth|2026": {
@@ -306,6 +317,11 @@
 "dune part one dune part two double feature|2026": {},
 "dune part one reissue|2026": {},
 "dune part three insider screenings|2026": {},
+"dune part three|2026": {
+"douban": null,
+"lang": "English",
+"zh": null
+},
 "dune part two reissue|2026": {},
 "dune|": {},
 "dune|2021": {},
@@ -900,6 +916,7 @@
 "lang": "Spanish",
 "zh": "混血狂花"
 },
+"peregrine falcon|2026": {},
 "perinbaba|1985": {
 "douban": null,
 "lang": "Slovak",
