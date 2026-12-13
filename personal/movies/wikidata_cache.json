@@ -11,6 +11,11 @@
 "lang": "English",
 "zh": "猛鬼街"
 },
+"a pistol for ringo|1965": {
+"douban": "4008620",
+"lang": "Italian",
+"zh": null
+},
 "a talent for murder|2026": {
 "douban": null,
 "lang": "English",
@@ -284,12 +289,22 @@
 "zh": "无间道风云"
 },
 "desu 7|2026": {},
+"detective bureau 2 3 go to hell bastards|1963": {
+"douban": "3449746",
+"lang": "Japanese",
+"zh": null
+},
 "devil story|1986": {
 "douban": "3313016",
 "lang": null,
 "zh": null
 },
 "die hard re release|2026": {},
+"die hard|": {
+"douban": "1292697",
+"lang": "English",
+"zh": "虎胆龙威"
+},
 "digger|2026": {},
 "disco|2026": {},
 "disneys hexed|2026": {},
@@ -664,6 +679,11 @@
 "zh": "克拉拉与太阳"
 },
 "klaus|2019": {},
+"krampus|2015": {
+"douban": "25962790",
+"lang": "English",
+"zh": "圣诞妖怪：坎卜斯"
+},
 "kung fu soccer|2026": {
 "douban": "36452545",
 "lang": "Standard Chinese",
@@ -1203,6 +1223,7 @@
 "zh": null
 },
 "spider man brand new brand new day|2026": {},
+"spiral|2026": {},
 "spookies|1986": {
 "douban": "1299029",
 "lang": "English",
