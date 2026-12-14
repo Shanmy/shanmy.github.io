@@ -6,6 +6,11 @@
 },
 "418|2026": {},
 "a beautiful mind 25th anniversary|2026": {},
+"a christmas story|": {
+"douban": null,
+"lang": "English",
+"zh": "圣诞故事"
+},
 "a nightmare on elm street|": {
 "douban": "1298389",
 "lang": "English",
@@ -182,6 +187,7 @@
 },
 "christine|1984": {},
 "christmas at the kringles|2026": {},
+"christmas pop up|2026": {},
 "cinema italian style 2026 a year of school|2025": {
 "douban": null,
 "lang": "Italian",
@@ -759,6 +765,11 @@
 },
 "maya lady|2026": {},
 "mayan chapter 1|2026": {},
+"meet me in st louis|1944": {
+"douban": null,
+"lang": "English",
+"zh": "火树银花"
+},
 "members only mystery movie november 2026|": {},
 "metropolitan opera carmen encore|2026": {},
 "metropolitan opera samson et dalila|2026": {
@@ -1360,6 +1371,7 @@
 "lang": null,
 "zh": null
 },
+"tutu|2026": {},
 "tv party doomed occult detectives|": {},
 "twilight saga breaking dawn part 1|2011": {
 "douban": "3289081",
@@ -1416,6 +1428,7 @@
 "verity|2026": {},
 "veronica project space presents dessiller les yeux four by jean vigo|1930": {},
 "vhs aber alles presentsa|1991": {},
+"vhs aber alles presents|1989": {},
 "victorian psycho|2026": {
 "douban": null,
 "lang": "English",
