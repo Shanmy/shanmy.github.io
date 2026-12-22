@@ -424,6 +424,11 @@
 "fargo in|1996": {},
 "fatherland|2026": {},
 "festive fun with peppa cinema experience|2026": {},
+"filipinana|2026": {
+"douban": null,
+"lang": null,
+"zh": "菲律宾女孩"
+},
 "films of andrzej wajda man of marble|1976": {
 "douban": "1301124",
 "lang": "Polish",
@@ -722,6 +727,11 @@
 "douban": null,
 "lang": null,
 "zh": null
+},
+"kill bill the whole bloody affair|": {
+"douban": "10756537",
+"lang": "English",
+"zh": "杀死比尔：血色全传"
 },
 "king of kings|2025": {
 "douban": null,
